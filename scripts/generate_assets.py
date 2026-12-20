@@ -62,11 +62,22 @@ def draw_ntp_background(width: int = 1920, height: int = 1080) -> None:
     surface.write_to_png(str(IMAGES / "ntp_background.png"))
 
 
+def draw_toolbar_background(width: int = 64, height: int = 64) -> None:
+    # Imagem sólida usada para pintar toolbar, aba ativa, favoritos e painéis
+    # em #1E1E1E sem depender da cor derivada de `toolbar` pelo Chromium.
+    surface = cairo.ImageSurface(cairo.FORMAT_RGB24, width, height)
+    ctx = cairo.Context(surface)
+    ctx.set_source_rgb(*SURFACE)
+    ctx.paint()
+    surface.write_to_png(str(IMAGES / "toolbar_background.png"))
+
+
 def main() -> None:
     ICONS.mkdir(parents=True, exist_ok=True)
     IMAGES.mkdir(parents=True, exist_ok=True)
     for size in (16, 48, 128):
         draw_icon(size, ICONS / f"icon{size}.png")
+    draw_toolbar_background()
     draw_ntp_background()
     print("Assets gerados em", ROOT)
 

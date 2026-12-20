@@ -15,6 +15,7 @@ REQUIRED_FILES = [
     "icons/icon16.png",
     "icons/icon48.png",
     "icons/icon128.png",
+    "images/toolbar_background.png",
     "images/ntp_background.png",
 ]
 
@@ -103,6 +104,7 @@ def main() -> None:
         "icons/icon16.png": (16, 16),
         "icons/icon48.png": (48, 48),
         "icons/icon128.png": (128, 128),
+        "images/toolbar_background.png": (64, 64),
         "images/ntp_background.png": (1920, 1080),
     }
     for rel, expected in expected_sizes.items():

@@ -125,7 +125,8 @@ Depois de aplicar, confira:
 - `brave-origin://extensions` mostra **Dark Monochrome — Brave Origin**.
 - A faixa de abas e as abas inativas ficam em `#121212`.
 - A aba ativa, a toolbar e a barra de favoritos ficam em `#1E1E1E`.
-- O campo de endereço fica em `#323232` (derivado pelo Chromium).
+- O campo de endereço fica em `#202124` quando desfocado (mínimo permitido pelo
+  Chromium) e em `#1E1E1E` quando focado.
 - Os textos e ícones principais ficam em `#CBCBCB`.
 - A Nova Aba fica em `#121212` quando não há cor personalizada conflitante.
 
@@ -174,7 +175,7 @@ Se os assets forem alterados no código-fonte, regenere-os com
 | Tema não é aplicado ao reiniciar | Flag ausente, caminho relativo ou linha `--load-extension=` duplicada | Use uma única linha com caminhos absolutos separados por vírgula e reinicie |
 | Outra extensão não carrega mais | A linha `--load-extension=` foi substituída em vez de acrescentada | Combine todos os caminhos na mesma linha ou restaure o backup |
 | Nova Aba continua em outra cor | Cor personalizada da Nova Aba no Brave prevalece | Ajuste em **Personalizar → Cor de fundo** para `#121212` |
-| Campo de endereço não é exatamente `#121212` | Limitação do Chromium: o tom é derivado de `toolbar` | Comportamento esperado; resultado é `#323232` |
+| Campo de endereço não é exatamente `#1E1E1E` | Limitação do Chromium: o tom desfocado é derivado de `toolbar` com contraste mínimo de 1,3 | Comportamento esperado; resultado é `#202124` (desfocado) e `#1E1E1E` (focado) |
 | Aviso de tema com botão **Undo** | O Brave permite desfazer a aplicação recém-instalada | Não clique em **Undo** se quiser manter o tema |
 
 Para problemas não listados, abra uma issue em

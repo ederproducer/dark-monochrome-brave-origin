@@ -19,6 +19,7 @@ zip -q -X -9 "$OUT" \
   icons/icon16.png \
   icons/icon48.png \
   icons/icon128.png \
+  images/toolbar_background.png \
   images/ntp_background.png \
   README.md \
   LICENSE \

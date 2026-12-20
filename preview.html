@@ -8,7 +8,7 @@
   :root {
     --bg: #121212;
     --surface: #1e1e1e;
-    --urlbar: #323232;
+    --urlbar: #202124;
     --border: #303030;
     --border-soft: #2a2a2a;
     --highlight: #353535;
@@ -252,7 +252,7 @@
         <div class="swatch"><span class="chip" style="background:#1E1E1E"></span><div class="meta"><div class="hex">#1E1E1E</div><div class="name">Superfície: toolbar, aba ativa, favoritos, popup</div></div></div>
         <div class="swatch"><span class="chip" style="background:#303030"></span><div class="meta"><div class="hex">#303030</div><div class="name">Bordas e separadores</div></div></div>
         <div class="swatch"><span class="chip" style="background:#353535"></span><div class="meta"><div class="hex">#353535</div><div class="name">Seleção / destaque</div></div></div>
-        <div class="swatch"><span class="chip" style="background:#323232"></span><div class="meta"><div class="hex">#323232</div><div class="name">Campo de endereço no Brave (derivado)</div></div></div>
+        <div class="swatch"><span class="chip" style="background:#202124"></span><div class="meta"><div class="hex">#202124</div><div class="name">Campo de endereço desfocado (mínimo do Chromium)</div></div></div>
         <div class="swatch"><span class="chip" style="background:#CBCBCB"></span><div class="meta"><div class="hex">#CBCBCB</div><div class="name">Texto principal e ícones</div></div></div>
         <div class="swatch"><span class="chip" style="background:#D9D9D9"></span><div class="meta"><div class="hex">#D9D9D9</div><div class="name">Texto de destaque / atenção</div></div></div>
         <div class="swatch"><span class="chip" style="background:#767676"></span><div class="meta"><div class="hex">#767676</div><div class="name">Placeholder e ícones secundários</div></div></div>
@@ -265,9 +265,9 @@
         <thead><tr><th>Elemento</th><th>Como fica no Brave</th></tr></thead>
         <tbody>
           <tr><td>Faixa de abas e abas inativas</td><td><code>#121212</code> via <code>frame</code></td></tr>
-          <tr><td>Aba ativa e toolbar</td><td><code>#1E1E1E</code> via <code>toolbar</code></td></tr>
-          <tr><td>Barra de favoritos</td><td><code>#1E1E1E</code> (derivada da toolbar)</td></tr>
-          <tr><td>Campo de endereço</td><td><code>#323232</code> — o Chromium clareia a toolbar; não há chave de manifesto para fixar o tom exato</td></tr>
+          <tr><td>Aba ativa e toolbar</td><td><code>#1E1E1E</code> via imagem <code>theme_toolbar</code></td></tr>
+          <tr><td>Barra de favoritos</td><td><code>#1E1E1E</code> via imagem <code>theme_toolbar</code></td></tr>
+          <tr><td>Campo de endereço</td><td><code>#202124</code> desfocado (mínimo do Chromium) e <code>#1E1E1E</code> focado via <code>omnibox_background</code></td></tr>
           <tr><td>Textos, ícones e favoritos</td><td><code>#CBCBCB</code></td></tr>
           <tr><td>Dropdown do omnibox</td><td><code>#1E1E1E</code> via <code>omnibox_background</code></td></tr>
           <tr><td>Nova aba</td><td><code>#121212</code> via imagem e cor <code>ntp_background</code></td></tr>
@@ -279,7 +279,7 @@
   <ul class="notes">
     <li><strong>Borda laranja:</strong> o <span class="orange-dot"></span><code>#E58D15</code> nas capturas de referência é a borda de janela do Hyprland, não do tema do Firefox. Por isso ficou fora do tema — ela continua sendo controlada pelo gerenciador de janelas.</li>
     <li><strong>Nova aba no Brave:</strong> se o Brave estiver com uma cor de fundo personalizada, ela prevalece sobre a imagem do tema. Em <em>Personalizar → Cor de fundo</em>, use <code>#121212</code> ou redefina o fundo para seguir o tema.</li>
-    <li><strong>Campo de endereço:</strong> no Firefox ele é <code>#121212</code> com borda <code>#303030</code>; no Brave Origin o tema deixa o campo em <code>#323232</code>, que é o tom calculado pelo Chromium a partir de <code>#1E1E1E</code>.</li>
+    <li><strong>Campo de endereço:</strong> no Firefox ele é <code>#121212</code> com borda <code>#303030</code>; no Brave Origin o campo desfocado fica em <code>#202124</code>, o piso calculado pelo Chromium (contraste mínimo de 1,3), e em <code>#1E1E1E</code> quando focado. O <code>#1E1E1E</code> exato no estado desfocado exigiria alterar o código do Chromium/Brave.</li>
   </ul>
 </div>
 </body>
