@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Dark Monochrome — Brave Origin",
+  "short_name": "Dark Monochrome",
+  "description": "Tema escuro para Brave Origin com a paleta do tema Dark Monochrome do Firefox: #121212, #1E1E1E, #303030 e #CBCBCB.",
+  "homepage_url": "https://github.com/ederproducer/dark-monochrome-brave-origin",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_ntp_background": "images/ntp_background.png"
+    },
+    "colors": {
+      "frame": [18, 18, 18],
+      "frame_inactive": [18, 18, 18],
+      "background_tab": [18, 18, 18],
+      "background_tab_inactive": [18, 18, 18],
+      "toolbar": [30, 30, 30],
+      "tab_text": [203, 203, 203],
+      "tab_background_text": [203, 203, 203],
+      "toolbar_text": [203, 203, 203],
+      "toolbar_button_icon": [203, 203, 203],
+      "bookmark_text": [203, 203, 203],
+      "omnibox_background": [30, 30, 30],
+      "omnibox_text": [203, 203, 203],
+      "ntp_background": [18, 18, 18],
+      "ntp_header": [18, 18, 18],
+      "ntp_text": [203, 203, 203],
+      "ntp_link": [217, 217, 217]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Cache gerado pelo Brave/Chromium ao carregar o tema sem compactação
+Cached Theme.pak
+
+# Artefatos de build
+dist/
+
+# Arquivos temporários e backups locais
+*.bak
+*.bak.*
+.DS_Store
